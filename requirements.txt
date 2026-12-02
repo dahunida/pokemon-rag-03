@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+pypdf==6.17.0
+scikit-learn
+plotly
